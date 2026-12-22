@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f2f8fc;
+  color: #233447;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.page {
+  width: min(100% - 32px, 800px);
+  margin: 32px auto;
+  padding: clamp(20px, 5vw, 40px);
+  background: #fff;
+  border: 1px solid #dceaf3;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(48, 91, 120, 0.08);
+}
+
+h1 {
+  margin: 0 0 8px;
+  color: #183c59;
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.disclosure {
+  margin: 0 0 20px;
+  color: #526a7b;
+  font-size: 0.9rem;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+figcaption {
+  margin-top: 8px;
+  color: #617789;
+  font-size: 0.9rem;
+}
+
+.amazon-button {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 16px auto 32px;
+  padding: 13px 22px;
+  border-radius: 8px;
+  background: #2679a8;
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.amazon-button:hover,
+.amazon-button:focus-visible {
+  background: #1d628a;
+}
+
+section {
+  margin-top: 28px;
+}
+
+h2 {
+  margin-bottom: 8px;
+  color: #214f70;
+  font-size: 1.25rem;
+}
+
+ul {
+  padding-left: 22px;
+}
+
+.faq details {
+  padding: 12px 0;
+  border-bottom: 1px solid #e1edf4;
+}
+
+.faq summary {
+  color: #214f70;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.faq details p {
+  margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+  .page {
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .amazon-button {
+    width: 100%;
+  }
+}
